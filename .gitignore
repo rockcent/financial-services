@@ -45,3 +45,6 @@ coverage/
 TASKS.md
 MEMORY.md
 .claude/worktrees/
+
+# Local MCP overrides
+.mcp.local.json

@@ -1,3 +1,10 @@
 {
-  "mcpServers": {}
+  "mcpServers": {
+    "akshare-local": {
+      "type": "command",
+      "command": "python3",
+      "args": ["scripts/financial_data_mcp.py"],
+      "env": {}
+    }
+  }
 }
